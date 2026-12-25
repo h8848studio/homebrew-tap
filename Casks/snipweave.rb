@@ -1,6 +1,6 @@
 cask "snipweave" do
-  version "0.9.5"
-  sha256 "5922bfd60c4a84dbe8993789e9d9ca90158322b8873ff173cab94c0eb3a91fdb"
+  version "0.9.6"
+  sha256 "f1685c6ba5b37a7d4fb65669e1c663dd54dd7a473ed208c45c1391123cc69423"
 
   url "https://github.com/h8848studio/SnipWeave/releases/download/v#{version}/SnipWeave-#{version}-arm64.dmg"
   name "SnipWeave"
