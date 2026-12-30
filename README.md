@@ -8,7 +8,7 @@
 brew install --cask h8848studio/tap/snipweave
 ```
 
-**[v0.9.8 · Build 54](https://github.com/h8848studio/SnipWeave/releases/tag/v0.9.8)** adds optional AI OCR and screenshot translation. Local OCR remains the default. AI actions send the entire selection to your configured provider and may incur charges. Save temporary captures and quit before upgrading. [Upgrade and permission guide](https://github.com/h8848studio/SnipWeave/blob/v0.9.8/README.md#upgrading-to-v098).
+**[v0.9.9 · Build 56](https://github.com/h8848studio/SnipWeave/releases/tag/v0.9.9)** fixes a launch crash during OCR warm-up on macOS 15. Local OCR remains the default. AI actions send the entire selection to your configured provider and may incur charges. Save temporary captures and quit before upgrading. [Upgrade and permission guide](https://github.com/h8848studio/SnipWeave/blob/v0.9.9/README.md#upgrading-to-v099).
 
 To update:
 
@@ -27,4 +27,4 @@ brew uninstall --cask snipweave
 
 仅支持 Apple 芯片及 macOS 14 以上（含 14）。预览版未经 Apple 公证，系统可能阻止打开。手动安装过的用户，请先退出应用并将旧版移出「应用程序」，再运行上方安装命令。也可[从源码构建](https://github.com/h8848studio/SnipWeave/blob/main/README.zh-CN.md)。
 
-**[v0.9.8（Build 54）](https://github.com/h8848studio/SnipWeave/releases/tag/v0.9.8)** 新增可选的 AI 识别和截图翻译。默认仍在本地识别。使用 AI 识别或翻译时，整个选区会发给你配置的服务商，可能产生费用。升级前请保存临时截图并退出，再运行 `brew update && brew upgrade --cask snipweave`。详见[中文版升级说明](https://github.com/h8848studio/SnipWeave/blob/v0.9.8/README.zh-CN.md#升级到-v098)。
+**[v0.9.9（Build 56）](https://github.com/h8848studio/SnipWeave/releases/tag/v0.9.9)** 修复了 macOS 15 上因 OCR 预热导致的启动闪退。默认仍在本地识别。使用 AI 识别或翻译时，整个选区会发给你配置的服务商，可能产生费用。升级前请保存临时截图并退出，再运行 `brew update && brew upgrade --cask snipweave`。详见[中文版升级说明](https://github.com/h8848studio/SnipWeave/blob/v0.9.9/README.zh-CN.md#升级到-v099)。
