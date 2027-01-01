@@ -1,8 +1,8 @@
 cask "snipweave" do
-  version "1.0.0"
-  sha256 "a0c59775fe7822313e04a6b5cb2e46fe57d4b24568b58be6274c24b3e5765345"
+  version "1.0.0,58"
+  sha256 "bd39165b4a2365246678b0e27a6825f0443a443b102a91e42fa67f5347f0e0de"
 
-  url "https://github.com/h8848studio/SnipWeave/releases/download/v#{version}/SnipWeave-#{version}-arm64.dmg"
+  url "https://github.com/h8848studio/SnipWeave/releases/download/v#{version.before_comma}/SnipWeave-#{version.before_comma}-build#{version.after_comma}-arm64.dmg"
   name "SnipWeave"
   desc "Capture, annotate and stitch scrolling screenshots"
   homepage "https://github.com/h8848studio/SnipWeave"
